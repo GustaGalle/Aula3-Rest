@@ -1,0 +1,11 @@
+/**
+     * Método para buscar contatos pelo nome.
+     * @param name O nome a ser buscado, passado como parâmetro na URL.
+     * @return Uma lista de contatos que correspondem ao nome.
+     * Exemplo de acesso: GET /api/contacts/search?name=João
+     */
+    @GetMapping("/search")
+    public List<Contact> searchByName(@RequestParam("name") String name) {
+        return contactRepository.findByName(name);
+    }
+    // =

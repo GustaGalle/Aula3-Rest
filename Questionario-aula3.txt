@@ -1,0 +1,30 @@
+Nome: Gustavo Tadeu Gallego da Silva - GU3046435
+Aula3 - Exercício: 3 - Pesquisa sobre REST e SOAP
+---------------------------------------------------------
+
+1. Qual a principal diferença entre REST e SOAP?
+R: SOAP é um protocolo rígido e padronizado, que usa apenas XML para mensagens. Já REST é um estilo de arquitetura mais flexível e leve, que suporta vários formatos (como JSON e XML) e utiliza os métodos HTTP
+----------
+
+2.Em quais cenários SOAP ainda é utilizado?
+R:Aplicações empresariais, integrações corporativas e serviços que necessitam de transações e segurança rigorosas. 
+--------
+
+3.Quais são as vantagens e desvantagens de usar REST ao invés de SOAP?
+R:Rest é mais simples e flexível(diferentes formatos de dados enquanto o SOAP somente XML), tem melhor performance e escalabilidade, mas não tem segurança integrada como o SOAP e sua padronização não é tão rigorosa.
+---------
+
+4.O que é WS-Security e como ele se compara à segurança em APIs REST?
+R:É um padrão de segurançado SOAP. É como se fosse um "pacote de segurança completo" que já vem com o protocolo. Ele define como criptografar a mensagem, como colocar uma assinatura digital e como garantir a integridade dos dados dentro do próprio arquivo XML da mensagem.
+---------
+
+5.Explique o modelo de maturidade de Richardson.
+R:O Modelo de Maturidade de Richardson é uma forma de medir "o quão REST" uma API realmente é. Ele tem 4 níveis:
+Nível 0 - O Pântano de POX (Plain Old XML): A API usa HTTP, mas só como um transporte. Geralmente tem um único endpoint e usa só o método POST para tudo. É basicamente o SOAP sem as partes boas do SOAP.
+Nível 1 - Recursos: A API começa a usar múltiplos endpoints para representar diferentes "recursos" (ex: /contacts, /users). Já é uma organização melhor, mas ainda usa o método POST pra quase tudo.
+Nível 2 - Verbos HTTP: A API começa a usar os verbos HTTP de forma correta para manipular os recursos. Por exemplo, usa GET pra ler, POST pra criar, PUT pra atualizar e DELETE pra apagar. A maioria das APIs "REST" que a gente vê no mercado está nesse nível.
+Nível 3 - HATEOAS (Hypermedia as the Engine of Application State): Esse é o nível "Glória do REST". Além de fazer tudo do nível 2, a resposta da API vem com links que dizem ao cliente quais são as próximas ações possíveis. Por exemplo, ao pedir os dados de um contato, a resposta poderia vir com o link para atualizar (/contacts/1) ou deletar (/contacts/1). Isso deixa a API mais "auto-descritiva", e o cliente não precisa saber todas as URLs de antemão.
+---------------
+
+6.O que é GraphQL? 
+R:GraphQL é uma linguagem de consulta para APIs criada pelo Facebook. Ele é uma alternativa ao REST. A grande diferença é que, em vez de ter vários endpoints fixos como no REST (ex: /contacts, /contacts/1, /contacts/1/email), o GraphQL geralmente tem um único endpoint.
